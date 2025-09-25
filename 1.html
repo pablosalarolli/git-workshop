@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+    <script src="https://d3js.org/d3.v7.min.js"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@3.9.1"></script>
+    <style>
+      .slide-container {
+        width: 1280px;
+        min-height: 720px;
+        background: linear-gradient(135deg, #d8ffff 0%, #aed7f8 100%);
+        font-family: 'Segoe UI', Arial, sans-serif;
+        color: #333333;
+        margin: 0 auto;
+        padding: 40px;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+      }
+      .title {
+        font-size: 72px;
+        font-weight: bold;
+        margin-bottom: 30px;
+        text-align: center;
+        background: linear-gradient(90deg, #f05033, #000000);
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+      }
+      .subtitle {
+        font-size: 36px;
+        margin-bottom: 50px;
+        text-align: center;
+      }
+      .logo-container {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        margin-bottom: 40px;
+      }
+      .logo {
+        height: 150px;
+        margin: 0 30px;
+      }
+      .content {
+        font-size: 24px;
+        text-align: center;
+        max-width: 800px;
+        margin-bottom: 40px;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="slide-container">
+      <h1 class="title">Git e GitHub Essencial</h1>
+      <h2 class="subtitle">Guia Rápido para Controle de Versão</h2>
+      
+      <div class="logo-container">
+        <img src="img/logo_git.png" alt="Logo do Git" class="logo">
+        <img src="img/logo_github.png" alt="Logo do GitHub" class="logo">
+      </div>
+      
+      <div class="content">
+        <p><strong>O que é Controle de Versão?</strong> Sistema que registra alterações em arquivos ao longo do tempo.</p>
+        <p><strong>Por que é importante?</strong> Colaboração, histórico completo, segurança e experimentação.</p>
+        <p><strong>Neste treinamento:</strong> Conceitos básicos, comandos essenciais, integração com VSCode e extensões úteis.</p>
+      </div>
+    </div>
+  </body>
+</html>
