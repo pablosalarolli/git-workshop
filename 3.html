@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+    <script src="https://d3js.org/d3.v7.min.js"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@3.9.1"></script>
+    <style>
+      body {
+        font-family: 'Roboto', sans-serif;
+        color: #333333;
+      }
+      .slide-container {
+        width: 1280px;
+        min-height: 720px;
+        background: #F2F2F2;
+        margin: 0 auto;
+        padding: 40px;
+      }
+      .title {
+        color: #0078D7;
+        font-size: 36px;
+        font-weight: bold;
+        margin-bottom: 20px;
+      }
+      .highlight {
+        color: #FF5722;
+        font-weight: bold;
+      }
+      .content-grid {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 20px;
+        min-height: 580px;
+      }
+      .feature-card {
+        transition: transform 0.2s;
+      }
+      .feature-card:hover {
+        transform: translateY(-2px);
+      }
+      .comparison-table {
+        width: 100%;
+        border-collapse: collapse;
+        margin-top: 20px;
+      }
+      .comparison-table th {
+        background-color: #24292e;
+        color: white;
+        padding: 10px;
+        text-align: left;
+      }
+      .comparison-table td {
+        padding: 10px;
+        border-bottom: 1px solid #e0e0e0;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="slide-container">
+      <h1 class="title">GitHub: A Plataforma Social para o seu Código</h1>
+      
+      <div class="content-grid">
+        <!-- Coluna da esquerda -->
+        <div class="flex flex-col justify-between">
+          <div>
+            <p class="text-xl mb-4">O GitHub é uma <span class="highlight">plataforma de hospedagem</span> de repositórios Git que adiciona funcionalidades de colaboração e rede social ao controle de versão.</p>
+            
+            <div class="bg-white p-4 rounded-lg shadow-md mb-5">
+              <h2 class="text-lg font-bold mb-2 text-blue-600">Funcionalidades Principais</h2>
+              <div class="grid grid-cols-2 gap-3">
+                <div class="feature-card p-2 bg-blue-50 rounded">
+                  <h3 class="font-bold"><i class="fas fa-code-branch mr-2"></i>Pull Requests</h3>
+                  <p class="text-sm">Propor, revisar e discutir mudanças antes de integrar ao código principal</p>
+                </div>
+                <div class="feature-card p-2 bg-blue-50 rounded">
+                  <h3 class="font-bold"><i class="fas fa-exclamation-circle mr-2"></i>Issues</h3>
+                  <p class="text-sm">Rastrear bugs, melhorias e tarefas para seu projeto</p>
+                </div>
+                <div class="feature-card p-2 bg-blue-50 rounded">
+                  <h3 class="font-bold"><i class="fas fa-code mr-2"></i>Code Review</h3>
+                  <p class="text-sm">Revisar código linha por linha com comentários contextuais</p>
+                </div>
+                <div class="feature-card p-2 bg-blue-50 rounded">
+                  <h3 class="font-bold"><i class="fas fa-users mr-2"></i>Colaboração</h3>
+                  <p class="text-sm">Trabalhar em equipe com controle de acesso e permissões</p>
+                </div>
+              </div>
+            </div>
+          </div>
+          
+          <table class="comparison-table">
+            <tr>
+              <th>Git</th>
+              <th>GitHub</th>
+            </tr>
+            <tr>
+              <td>Ferramenta de controle de versão</td>
+              <td>Plataforma de hospedagem</td>
+            </tr>
+            <tr>
+              <td>Funciona localmente</td>
+              <td>Serviço baseado na nuvem</td>
+            </tr>
+            <tr>
+              <td>Gerencia histórico de código</td>
+              <td>Adiciona colaboração e recursos sociais</td>
+            </tr>
+          </table>
+        </div>
+        
+        <!-- Coluna da direita -->
+        <div class="flex flex-col justify-between">
+          <div class="flex justify-center items-center mb-5">
+            <div class="bg-white p-4 rounded-lg shadow-md w-full">
+              <div class="flex justify-center mb-4">
+                <i class="fab fa-github text-8xl"></i>
+              </div>
+              <p class="text-center text-lg">Mais de 100 milhões de repositórios e 65+ milhões de desenvolvedores em todo o mundo</p>
+            </div>
+          </div>
+          
+          <div class="bg-white p-4 rounded-lg shadow-md">
+            <h2 class="text-lg font-bold mb-2 text-blue-600">Alternativas ao GitHub</h2>
+            <div class="grid grid-cols-3 gap-3 text-center">
+              <div class="p-2">
+                <i class="fab fa-gitlab text-4xl mb-2 text-orange-600"></i>
+                <p class="font-bold">GitLab</p>
+              </div>
+              <div class="p-2">
+                <i class="fab fa-bitbucket text-4xl mb-2 text-blue-400"></i>
+                <p class="font-bold">Bitbucket</p>
+              </div>
+              <div class="p-2">
+                <i class="fas fa-code-branch text-4xl mb-2 text-green-600"></i>
+                <p class="font-bold">Gitea</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
