@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+    <script src="https://d3js.org/d3.v7.min.js"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@3.9.1"></script>
+    <style>
+      body {
+        font-family: 'Roboto', sans-serif;
+        color: #333333;
+      }
+      .slide-container {
+        width: 1280px;
+        min-height: 720px;
+        background: #F2F2F2;
+        margin: 0 auto;
+        padding: 40px;
+      }
+      .title {
+        color: #0078D7;
+        font-size: 36px;
+        font-weight: bold;
+        margin-bottom: 20px;
+      }
+      .highlight {
+        color: #FF5722;
+        font-weight: bold;
+      }
+      .content-grid {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 20px;
+        min-height: 580px;
+      }
+      .feature-card {
+        transition: transform 0.2s;
+      }
+      .feature-card:hover {
+        transform: translateY(-2px);
+      }
+    </style>
+  </head>
+  <body>
+    <div class="slide-container">
+      <h1 class="title">Integração com VSCode: Fluxo de Trabalho Simplificado</h1>
+      
+      <div class="content-grid">
+        <!-- Coluna da esquerda -->
+        <div class="flex flex-col justify-between">
+          <div>
+            <p class="text-xl mb-4">O Visual Studio Code possui <span class="highlight">integração nativa</span> com Git, facilitando seu fluxo de trabalho diário.</p>
+            
+            <div class="bg-white p-3 rounded-lg shadow-md mb-4">
+              <h2 class="text-lg font-bold mb-2 text-blue-600">Recursos Nativos do VSCode</h2>
+              <ul class="space-y-2">
+                <li><i class="fas fa-check-circle text-green-500 mr-2"></i> Interface visual para Source Control</li>
+                <li><i class="fas fa-check-circle text-green-500 mr-2"></i> Destaque de alterações na lateral do editor</li>
+                <li><i class="fas fa-check-circle text-green-500 mr-2"></i> Comandos Git integrados na paleta de comandos</li>
+                <li><i class="fas fa-check-circle text-green-500 mr-2"></i> Resolução de conflitos visual</li>
+              </ul>
+            </div>
+          </div>
+          
+          <div class="bg-blue-50 p-3 rounded-lg border-l-4 border-blue-500">
+            <h3 class="font-bold mb-1">Dica 1:</h3>
+            <p>Use o atalho <span class="highlight">Ctrl+Shift+G</span> (Windows/Linux) ou <span class="highlight">Cmd+Shift+G</span> (Mac) para acessar rapidamente a visualização do Source Control.</p>
+          </div>
+
+          <div class="bg-blue-50 p-3 rounded-lg border-l-4 border-blue-500">
+            <h3 class="font-bold mb-1">Dica 2:</h3>
+            <p>Você pode colocar no stage e realizar o commit de trechos de códigos de arquivos, não necessariamente de um arquivo inteiro. Basta abrir o arquivo na visualização do Source Control, selecionar o trecho com a mudança desejada, clicar com o botão direito e usar <span class="highlight">Stage Selected Ranges</span>.</p>
+          </div>
+        </div>
+        
+        <!-- Coluna da direita (fluxo de trabalho) -->
+        <div class="flex flex-col justify-between">
+          <div class="bg-white p-4 rounded-lg shadow-md mb-4">
+            <h2 class="text-lg font-bold mb-3 text-blue-600">Fluxo de Trabalho no VSCode</h2>
+            
+            <div class="space-y-3">
+              <div class="flex items-start">
+                <div class="bg-blue-100 rounded-full p-2 mr-3">
+                  <span class="font-bold">1</span>
+                </div>
+                <div>
+                  <h4 class="font-bold">Edite seus arquivos</h4>
+                  <p class="text-sm">As alterações são destacadas automaticamente na lateral do editor.</p>
+                </div>
+              </div>
+              
+              <div class="flex items-start">
+                <div class="bg-blue-100 rounded-full p-2 mr-3">
+                  <span class="font-bold">2</span>
+                </div>
+                <div>
+                  <h4 class="font-bold">Revise as mudanças</h4>
+                  <p class="text-sm">Na visualização do Source Control, veja todas as alterações pendentes.</p>
+                </div>
+              </div>
+              
+              <div class="flex items-start">
+                <div class="bg-blue-100 rounded-full p-2 mr-3">
+                  <span class="font-bold">3</span>
+                </div>
+                <div>
+                  <h4 class="font-bold">Stage e commit</h4>
+                  <p class="text-sm">Adicione arquivos ao stage com o + e faça commit com uma mensagem.</p>
+                </div>
+              </div>
+              
+              <div class="flex items-start">
+                <div class="bg-blue-100 rounded-full p-2 mr-3">
+                  <span class="font-bold">4</span>
+                </div>
+                <div>
+                  <h4 class="font-bold">Push para o remoto</h4>
+                  <p class="text-sm">Use o botão de sincronização ou o menu de opções para push/pull.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+          
+          <div class="bg-white p-3 rounded-lg shadow-md">
+            <h3 class="font-bold text-blue-600 mb-2">Benefícios da Integração</h3>
+            <ul class="space-y-1">
+              <li><i class="fas fa-arrow-right text-blue-500 mr-2"></i> Redução de troca de contexto</li>
+              <li><i class="fas fa-arrow-right text-blue-500 mr-2"></i> Visualização clara das alterações</li>
+              <li><i class="fas fa-arrow-right text-blue-500 mr-2"></i> Fluxo de trabalho mais rápido</li>
+              <li><i class="fas fa-arrow-right text-blue-500 mr-2"></i> Menos erros de comando</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>

@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+    <script src="https://d3js.org/d3.v7.min.js"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@3.9.1"></script>
+    <style>
+      .slide-container {
+        width: 1280px;
+        min-height: 720px;
+        background: #ffffff;
+        font-family: 'Segoe UI', Arial, sans-serif;
+        color: #333333;
+        margin: 0 auto;
+        padding: 40px;
+        display: flex;
+        flex-direction: column;
+      }
+      .title {
+        font-size: 36px;
+        font-weight: bold;
+        margin-bottom: 30px;
+        color: #007acc;
+      }
+      .content-container {
+        display: flex;
+        flex-direction: row;
+        justify-content: space-between;
+        flex: 1;
+        gap: 30px;
+      }
+      .extension-card {
+        flex: 1;
+        display: flex;
+        flex-direction: column;
+        border: 1px solid #e0e0e0;
+        border-radius: 8px;
+        overflow: hidden;
+        box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+      }
+      .extension-header {
+        background-color: #007acc;
+        color: white;
+        padding: 15px;
+        font-size: 24px;
+        font-weight: bold;
+        text-align: center;
+      }
+      .extension-image {
+        width: 100%;
+        height: 250px;
+        object-fit: cover;
+        border-bottom: 1px solid #e0e0e0;
+      }
+      .extension-content {
+        padding: 20px;
+        flex: 1;
+      }
+      .extension-description {
+        font-size: 18px;
+        margin-bottom: 15px;
+      }
+      .feature-list {
+        font-size: 16px;
+      }
+      .feature-item {
+        margin-bottom: 8px;
+        display: flex;
+        align-items: center;
+      }
+      .feature-icon {
+        color: #007acc;
+        margin-right: 10px;
+      }
+      .extension-footer {
+        background-color: #f5f5f5;
+        padding: 15px;
+        text-align: center;
+        font-size: 16px;
+      }
+      .extension-footer a {
+        color: #007acc;
+        text-decoration: none;
+        font-weight: bold;
+      }
+      .extension-footer a:hover {
+        text-decoration: underline;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="slide-container">
+      <h1 class="title">Extensões Úteis para Git e GitHub no VSCode</h1>
+      
+      <div class="content-container">
+        <!-- Git Graph Extension -->
+        <div class="extension-card">
+          <div class="extension-header">Git Graph</div>
+          <img src="https://private-us-east-1.manuscdn.com/sessionFile/vQM8lwCL7aTKZFgqzVBIic/sandbox/slides_resource_iqjfgurx5jluxhkzgeaeq-9ca18ea4-e2b-prod-aws_1758800957380_na1fn_L2hvbWUvdWJ1bnR1L2dpdF9naXRodWJfcHJlc2VudGF0aW9uL2ltYWdlcy9naXRfZ3JhcGg.png?x-oss-process=image/resize,w_1560,h_1560/format,webp&Expires=1798761600&Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9wcml2YXRlLXVzLWVhc3QtMS5tYW51c2Nkbi5jb20vc2Vzc2lvbkZpbGUvdlFNOGx3Q0w3YVRLWkZncXpWQklpYy9zYW5kYm94L3NsaWRlc19yZXNvdXJjZV9pcWpmZ3VyeDVqbHV4aGt6Z2VhZXEtOWNhMThlYTQtZTJiLXByb2QtYXdzXzE3NTg4MDA5NTczODBfbmExZm5fTDJodmJXVXZkV0oxYm5SMUwyZHBkRjluYVhSb2RXSmZjSEpsYzJWdWRHRjBhVzl1TDJsdFlXZGxjeTluYVhSZlozSmhjR2cucG5nP3gtb3NzLXByb2Nlc3M9aW1hZ2UvcmVzaXplLHdfMTU2MCxoXzE1NjAvZm9ybWF0LHdlYnAiLCJDb25kaXRpb24iOnsiRGF0ZUxlc3NUaGFuIjp7IkFXUzpFcG9jaFRpbWUiOjE3OTg3NjE2MDB9fX1dfQ__&Key-Pair-Id=K2HSFNDJXOU9YS&Signature=KoXA8iXNFbWCdUIJFjHc0TL9s5-z6YdFrlxDOF9y4LTW67JOZiERnb~IZtek7lVCUHGj~fXDx-jKFX33~h60MfhoV8PSUD-FS80NiYynZIQPZ2LmOg7OwdP2Z6p6P33ra964dOdlDIW6gwQwF4zpAwr7chm~81l82mbBbRiuXacIy6sIMU3wXJZTSPAsfSYZBHakCHtqpOnUGJAOnftjZzjgrLZ3gaK66UVhCVbsjQnz4DPG6gWSrLvDuOsJ3TrE-EASw3q7TKDiNbQifGhatcBquYOgAeZXpmco1cYJubJHvgOd5w-z0QAehAVlMy1hKunUsYFBj0zpHC1XIOeSrg__" alt="Git Graph Extension" class="extension-image">
+          <div class="extension-content">
+            <p class="extension-description">
+              <strong>Visualize o histórico do seu repositório Git</strong> com um gráfico de commits e branches interativo.
+            </p>
+            <div class="feature-list">
+              <div class="feature-item">
+                <i class="fas fa-project-diagram feature-icon"></i>
+                <span>Visualização gráfica do histórico de commits</span>
+              </div>
+              <div class="feature-item">
+                <i class="fas fa-code-branch feature-icon"></i>
+                <span>Visualização clara de branches e merges</span>
+              </div>
+              <div class="feature-item">
+                <i class="fas fa-search feature-icon"></i>
+                <span>Busca e filtragem de commits</span>
+              </div>
+              <div class="feature-item">
+                <i class="fas fa-terminal feature-icon"></i>
+                <span>Execução de comandos Git diretamente da interface</span>
+              </div>
+            </div>
+          </div>
+          <div class="extension-footer">
+            <a href="https://marketplace.visualstudio.com/items?itemName=mhutchie.git-graph" target="_blank">mhutchie.git-graph</a>
+          </div>
+        </div>
+        
+        <!-- GitHub Pull Requests and Issues Extension -->
+        <div class="extension-card">
+          <div class="extension-header">GitHub Pull Requests and Issues</div>
+          <img src="https://private-us-east-1.manuscdn.com/sessionFile/vQM8lwCL7aTKZFgqzVBIic/sandbox/slides_resource_iqjfgurx5jluxhkzgeaeq-9ca18ea4-e2b-prod-aws_1758799134577_na1fn_L2hvbWUvdWJ1bnR1L2dpdF9naXRodWJfcHJlc2VudGF0aW9uL2ltYWdlcy9naXRodWJfcHVsbF9yZXF1ZXN0cw.jpeg?x-oss-process=image/resize,w_1560,h_1560/format,webp&Expires=1798761600&Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9wcml2YXRlLXVzLWVhc3QtMS5tYW51c2Nkbi5jb20vc2Vzc2lvbkZpbGUvdlFNOGx3Q0w3YVRLWkZncXpWQklpYy9zYW5kYm94L3NsaWRlc19yZXNvdXJjZV9pcWpmZ3VyeDVqbHV4aGt6Z2VhZXEtOWNhMThlYTQtZTJiLXByb2QtYXdzXzE3NTg3OTkxMzQ1NzdfbmExZm5fTDJodmJXVXZkV0oxYm5SMUwyZHBkRjluYVhSb2RXSmZjSEpsYzJWdWRHRjBhVzl1TDJsdFlXZGxjeTluYVhSb2RXSmZjSFZzYkY5eVpYRjFaWE4wY3cuanBlZz94LW9zcy1wcm9jZXNzPWltYWdlL3Jlc2l6ZSx3XzE1NjAsaF8xNTYwL2Zvcm1hdCx3ZWJwIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzk4NzYxNjAwfX19XX0_&Key-Pair-Id=K2HSFNDJXOU9YS&Signature=quK3jMpGETipwjrPMOlA6TJXqMVdmsV5Nk4I0Gdilw0BJ41BZBfnLnwdccfJOzWV6vE1L3AiZSYmyLtNS11U45GahxBoSjH2T9Gv69dX6-trZ9xO8hqRjWQGOOsev7ihYZnAxw~XAX6CxIVRig3wMcdk3wnk8EVV7OTGF5XFlH-uByPg8Vn4dGZquPuS-oFQb47uaQxBeh3X6Eoa6d2n2mkU3HWvQSo4j5Avp5UMcI8HK0uaXeaixLz7ZsQ1YlLVvGnfN9SAKKFt3MY6SnEs1zD35rcsG-Z9y-0KHvMOFyg481JBwm4btMf4fVD-oEbvyiPFblkuYcCwcbpxpCioBg__" alt="GitHub Pull Requests and Issues Extension" class="extension-image">
+          <div class="extension-content">
+            <p class="extension-description">
+              <strong>Gerencie Pull Requests e Issues diretamente do VSCode</strong> sem precisar alternar para o navegador.
+            </p>
+            <div class="feature-list">
+              <div class="feature-item">
+                <i class="fas fa-code-branch feature-icon"></i>
+                <span>Criação e revisão de Pull Requests</span>
+              </div>
+              <div class="feature-item">
+                <i class="fas fa-exclamation-circle feature-icon"></i>
+                <span>Gerenciamento de Issues</span>
+              </div>
+              <div class="feature-item">
+                <i class="fas fa-comments feature-icon"></i>
+                <span>Comentários e discussões inline</span>
+              </div>
+              <div class="feature-item">
+                <i class="fas fa-check-circle feature-icon"></i>
+                <span>Aprovação e merge de PRs</span>
+              </div>
+            </div>
+          </div>
+          <div class="extension-footer">
+            <a href="https://marketplace.visualstudio.com/items?itemName=GitHub.vscode-pull-request-github" target="_blank">Desenvolvido oficialmente pela GitHub</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>

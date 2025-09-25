@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+    <script src="https://d3js.org/d3.v7.min.js"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@3.9.1"></script>
+    <style>
+      body {
+        font-family: 'Roboto', sans-serif;
+        color: #333333;
+      }
+      .slide-container {
+        width: 1280px;
+        min-height: 720px;
+        background: #F2F2F2;
+        margin: 0 auto;
+        padding: 40px;
+      }
+      .title {
+        color: #0078D7;
+        font-size: 36px;
+        font-weight: bold;
+        margin-bottom: 20px;
+      }
+      .highlight {
+        color: #FF5722;
+        font-weight: bold;
+      }
+      .content-grid {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 20px;
+        min-height: 580px;
+      }
+      .step-card {
+        transition: transform 0.2s;
+      }
+      .step-card:hover {
+        transform: translateY(-2px);
+      }
+      .resource-link {
+        color: #0078D7;
+        text-decoration: underline;
+        transition: color 0.2s;
+      }
+      .resource-link:hover {
+        color: #FF5722;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="slide-container">
+      <h1 class="title">Demonstração e Próximos Passos</h1>
+      
+      <div class="content-grid">
+        <!-- Coluna da esquerda -->
+        <div class="flex flex-col justify-between">
+          <div>
+            <p class="text-xl mb-4">Vamos colocar em <span class="highlight">prática</span> o que aprendemos com uma demonstração ao vivo.</p>
+            
+            <div class="bg-white p-4 rounded-lg shadow-md mb-5">
+              <h2 class="text-lg font-bold mb-3 text-blue-600">Roteiro da Demonstração</h2>
+              
+              <div class="space-y-3">
+                <div class="flex items-start step-card">
+                  <div class="bg-blue-100 rounded-full p-2 mr-3 flex-shrink-0">
+                    <span class="font-bold">1</span>
+                  </div>
+                  <div>
+                    <h4 class="font-bold">Inicializar um novo projeto</h4>
+                    <p class="text-sm">Criar um repositório local com <span class="font-mono">git init</span></p>
+                  </div>
+                </div>
+                
+                <div class="flex items-start step-card">
+                  <div class="bg-blue-100 rounded-full p-2 mr-3 flex-shrink-0">
+                    <span class="font-bold">2</span>
+                  </div>
+                  <div>
+                    <h4 class="font-bold">Criar e modificar arquivos</h4>
+                    <p class="text-sm">Adicionar arquivos HTML e CSS simples</p>
+                  </div>
+                </div>
+                
+                <div class="flex items-start step-card">
+                  <div class="bg-blue-100 rounded-full p-2 mr-3 flex-shrink-0">
+                    <span class="font-bold">3</span>
+                  </div>
+                  <div>
+                    <h4 class="font-bold">Adicionar e commitar mudanças</h4>
+                    <p class="text-sm">Usar <span class="font-mono">git add</span> e <span class="font-mono">git commit</span></p>
+                  </div>
+                </div>
+                
+                <div class="flex items-start step-card">
+                  <div class="bg-blue-100 rounded-full p-2 mr-3 flex-shrink-0">
+                    <span class="font-bold">4</span>
+                  </div>
+                  <div>
+                    <h4 class="font-bold">Criar repositório no GitHub</h4>
+                    <p class="text-sm">Conectar o repositório local ao GitHub</p>
+                  </div>
+                </div>
+                
+                <div class="flex items-start step-card">
+                  <div class="bg-blue-100 rounded-full p-2 mr-3 flex-shrink-0">
+                    <span class="font-bold">5</span>
+                  </div>
+                  <div>
+                    <h4 class="font-bold">Push para o GitHub</h4>
+                    <p class="text-sm">Enviar commits para o repositório remoto</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        
+        <!-- Coluna da direita -->
+        <div class="flex flex-col justify-between">
+          <div class="bg-white p-4 rounded-lg shadow-md mb-5">
+            <h2 class="text-lg font-bold mb-3 text-blue-600">Recursos para Continuar Aprendendo</h2>
+            
+            <div class="space-y-4">
+              <div>
+                <h3 class="font-bold"><i class="fas fa-book mr-2 text-blue-600"></i>Documentação Oficial</h3>
+                <ul class="ml-6 list-disc">
+                  <li><a href="https://git-scm.com/doc" class="resource-link">Git Documentation</a></li>
+                  <li><a href="https://docs.github.com" class="resource-link">GitHub Docs</a></li>
+                </ul>
+              </div>
+              
+              <div>
+                <h3 class="font-bold"><i class="fas fa-graduation-cap mr-2 text-blue-600"></i>Tutoriais Interativos</h3>
+                <ul class="ml-6 list-disc">
+                  <li><a href="https://learngitbranching.js.org" class="resource-link">Learn Git Branching</a></li>
+                  <li><a href="https://lab.github.com" class="resource-link">GitHub Learning Lab</a></li>
+                </ul>
+              </div>
+              
+              <div>
+                <h3 class="font-bold"><i class="fas fa-laptop-code mr-2 text-blue-600"></i>Cursos Online</h3>
+                <ul class="ml-6 list-disc">
+                  <li><a href="https://www.udemy.com/topic/git/" class="resource-link">Udemy</a></li>
+                  <li><a href="https://www.alura.com.br/cursos-online/programacao/git" class="resource-link">Alura</a></li>
+                </ul>
+              </div>
+              
+              <div>
+                <h3 class="font-bold"><i class="fas fa-book-open mr-2 text-blue-600"></i>Livros</h3>
+                <ul class="ml-6 list-disc">
+                  <li>"Pro Git" por Scott Chacon (gratuito online)</li>
+                  <li>"Git in Practice" por Mike McQuaid</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+          
+          <div class="bg-blue-50 p-3 rounded-lg border-l-4 border-blue-500">
+            <h3 class="font-bold mb-1">Lembre-se:</h3>
+            <p>A melhor maneira de aprender Git é <span class="highlight">praticando</span>. Crie projetos pessoais e experimente os comandos regularmente.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>

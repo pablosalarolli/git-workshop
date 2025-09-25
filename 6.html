@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+    <script src="https://d3js.org/d3.v7.min.js"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@3.9.1"></script>
+    <style>
+      .slide-container {
+        width: 1280px;
+        min-height: 720px;
+        background: #ffffff;
+        font-family: 'Segoe UI', Arial, sans-serif;
+        color: #333333;
+        margin: 0 auto;
+        padding: 40px;
+        display: flex;
+        flex-direction: column;
+      }
+      .title {
+        font-size: 36px;
+        font-weight: bold;
+        margin-bottom: 15px;
+        color: #f05033;
+      }
+      .subtitle {
+        font-size: 22px;
+        margin-bottom: 10px;
+        color: #24292e;
+      }
+      .commands-grid {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 10px;
+        flex: 1;
+      }
+      .command-item {
+        padding: 10px;
+        border-left: 4px solid #f05033;
+        background-color: #f8f8f8;
+        border-radius: 0 4px 4px 0;
+      }
+      .command-name {
+        font-family: 'Courier New', monospace;
+        font-size: 16px;
+        font-weight: bold;
+        color: #f05033;
+        margin-bottom: 4px;
+      }
+      .command-description {
+        font-size: 14px;
+        margin-bottom: 3px;
+      }
+      .command-example {
+        font-family: 'Courier New', monospace;
+        font-size: 12px;
+        background-color: #24292e;
+        color: #ffffff;
+        padding: 4px;
+        border-radius: 4px;
+        margin-top: 3px;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="slide-container">
+      <h1 class="title">Seus Primeiros Passos com Git: Comandos Fundamentais</h1>
+      
+      <div class="commands-grid">
+        <!-- Configuração e Ajuda -->
+        <div class="command-item">
+          <div class="command-name">git config</div>
+          <div class="command-description">Configura o Git com suas informações.</div>
+          <div class="command-example">$ git config --global user.name "Seu Nome"</div>
+          <div class="command-example">$ git config --global user.email "seu@email.com"</div>
+        </div>
+        
+        <div class="command-item">
+          <div class="command-name">git help</div>
+          <div class="command-description">Exibe ajuda sobre comandos do Git.</div>
+          <div class="command-example">$ git help</div>
+          <div class="command-example">$ git help &lt;comando&gt;</div>
+        </div>
+        
+        <div class="command-item">
+          <div class="command-name">git init</div>
+          <div class="command-description">Inicializa um novo repositório Git.</div>
+          <div class="command-example">$ git init</div>
+        </div>
+        
+        <!-- Comandos Básicos -->
+        <div class="command-item">
+          <div class="command-name">git add</div>
+          <div class="command-description">Adiciona arquivos à área de staging.</div>
+          <div class="command-example">$ git add arquivo.txt</div>
+          <div class="command-example">$ git add .</div>
+        </div>
+        
+        <div class="command-item">
+          <div class="command-name">git commit</div>
+          <div class="command-description">Registra as mudanças no histórico.</div>
+          <div class="command-example">$ git commit -m "Mensagem"</div>
+        </div>
+        
+        <div class="command-item">
+          <div class="command-name">git status</div>
+          <div class="command-description">Verifica o estado do repositório.</div>
+          <div class="command-example">$ git status</div>
+        </div>
+        
+        <div class="command-item">
+          <div class="command-name">git log</div>
+          <div class="command-description">Visualiza o histórico de commits.</div>
+          <div class="command-example">$ git log --oneline</div>
+        </div>
+        
+        <div class="command-item">
+          <div class="command-name">git branch</div>
+          <div class="command-description">Gerencia branches (ramificações).</div>
+          <div class="command-example">$ git branch</div>
+          <div class="command-example">$ git branch nova-branch</div>
+        </div>
+        
+        <div class="command-item">
+          <div class="command-name">git checkout</div>
+          <div class="command-description">Alterna entre branches.</div>
+          <div class="command-example">$ git checkout nome-da-branch</div>
+          <div class="command-example">$ git checkout -b nova-branch</div>
+        </div>
+        
+        <div class="command-item">
+          <div class="command-name">git remote</div>
+          <div class="command-description">Conecta ao repositório remoto.</div>
+          <div class="command-example">$ git remote add origin URL</div>
+        </div>
+        
+        <div class="command-item">
+          <div class="command-name">git push</div>
+          <div class="command-description">Envia commits para o repositório remoto.</div>
+          <div class="command-example">$ git push -u origin main</div>
+        </div>
+        
+        <div class="command-item">
+          <div class="command-name">git pull / clone</div>
+          <div class="command-description">Baixa mudanças ou clona repositórios.</div>
+          <div class="command-example">$ git pull origin main</div>
+          <div class="command-example">$ git clone URL</div>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>

@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+    <script src="https://d3js.org/d3.v7.min.js"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@3.9.1"></script>
+    <style>
+      body {
+        font-family: 'Roboto', sans-serif;
+        color: #333333;
+      }
+      .slide-container {
+        width: 1280px;
+        min-height: 720px;
+        background: #F2F2F2;
+        margin: 0 auto;
+        padding: 40px;
+      }
+      .title {
+        color: #0078D7;
+        font-size: 36px;
+        font-weight: bold;
+        margin-bottom: 20px;
+      }
+      .highlight {
+        color: #FF5722;
+        font-weight: bold;
+      }
+      .content-grid {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 20px;
+        min-height: 580px;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="slide-container">
+      <h1 class="title">Git: Por Trás das Cenas - Como Ele Rastreia Suas Mudanças</h1>
+      
+      <div class="content-grid">
+        <!-- Coluna da esquerda -->
+        <div class="flex flex-col justify-between">
+          <div>
+            <p class="text-xl mb-3">O Git não armazena <span class="highlight">diferenças</span> entre arquivos, mas sim <span class="highlight">snapshots completos</span> do seu projeto.</p>
+            
+            <div class="bg-white p-3 rounded-lg shadow-md mb-4">
+              <h2 class="text-lg font-bold mb-1 text-blue-600">Sistema de Conteúdo Endereçável</h2>
+              <p>Cada objeto é identificado por um <span class="highlight">hash SHA-1</span> único, calculado a partir do seu conteúdo.</p>
+            </div>
+            
+            <div class="grid grid-cols-3 gap-2 mb-4">
+              <div class="bg-white p-2 rounded-lg shadow-sm">
+                <h3 class="font-bold text-blue-600"><i class="fas fa-file-alt mr-1"></i>Blobs</h3>
+                <p class="text-sm">Conteúdo dos arquivos</p>
+              </div>
+              <div class="bg-white p-2 rounded-lg shadow-sm">
+                <h3 class="font-bold text-blue-600"><i class="fas fa-folder mr-1"></i>Trees</h3>
+                <p class="text-sm">Estrutura de diretórios</p>
+              </div>
+              <div class="bg-white p-2 rounded-lg shadow-sm">
+                <h3 class="font-bold text-blue-600"><i class="fas fa-code-branch mr-1"></i>Commits</h3>
+                <p class="text-sm">Metadados e histórico</p>
+              </div>
+            </div>
+          </div>
+          
+          <div class="bg-blue-50 p-3 rounded-lg border-l-4 border-blue-500">
+            <h3 class="font-bold mb-1">Comportamento com Arquivos Binários:</h3>
+            <p>O Git armazena binários como blobs completos, sem diff linha a linha. <span class="highlight">Cada versão</span> é armazenada integralmente, aumentando o tamanho do repositório.</p>
+          </div>
+        </div>
+        
+        <!-- Coluna da direita (imagens) -->
+        <div class="flex flex-col justify-center items-center">
+          <img src="img/git_internals.png" alt="Modelo de objetos do Git" width="500" height="350" class="mb-4 border border-gray-300 rounded-lg p-1 bg-white">
+          <img src="img/git_tree.webp" alt="Relação entre blobs e trees" width="350" height="250" class="border border-gray-300 rounded-lg p-1 bg-white">
+        </div>
+      </div>
+    </div>
+  </body>
+</html>

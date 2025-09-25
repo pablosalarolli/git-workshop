@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+    <script src="https://d3js.org/d3.v7.min.js"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@3.9.1"></script>
+    <style>
+      body {
+        font-family: 'Roboto', sans-serif;
+        color: #333333;
+      }
+      .slide-container {
+        width: 1280px;
+        min-height: 720px;
+        background: linear-gradient(135deg, #d8ffff 0%, #aed7f8 100%);
+        margin: 0 auto;
+        padding: 0;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        color: rgb(34, 31, 31);
+      }
+      .title {
+        font-size: 72px;
+        font-weight: bold;
+        margin-bottom: 40px;
+        text-align: center;
+        text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+      }
+      .subtitle {
+        font-size: 36px;
+        margin-bottom: 60px;
+        text-align: center;
+        max-width: 80%;
+      }
+      .contact-info {
+        font-size: 24px;
+        margin-top: 40px;
+        text-align: center;
+      }
+      .icon-container {
+        display: flex;
+        justify-content: center;
+        margin-top: 50px;
+        gap: 40px;
+      }
+      .icon {
+        font-size: 48px;
+        transition: transform 0.3s;
+      }
+      .icon:hover {
+        transform: scale(1.2);
+      }
+    </style>
+  </head>
+  <body>
+    <div class="slide-container">
+      <h1 class="title">Obrigado!</h1>
+      
+      <p class="subtitle">Esperamos que você tenha aprendido os fundamentos do Git e GitHub para iniciar sua jornada no controle de versão</p>
+      
+      <div class="contact-info">
+        <p class="mb-2">Dúvidas? Entre em contato:</p>
+        <p>pablo@gaintech.com.br</p>
+      </div>
+      
+      <div class="icon-container">
+        <a href="#" class="text-black"><i class="fab fa-github icon"></i></a>
+        <a href="#" class="text-black"><i class="fab fa-linkedin icon"></i></a>
+      </div>
+      
+      <p class="mt-16 text-lg">Acesse os materiais complementares em: <span class="underline">github.com/gaintechbr/git-workshop</span></p>
+    </div>
+  </body>
+</html>
