@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <!--  -->
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+    <script src="https://d3js.org/d3.v7.min.js"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@3.9.1"></script>
+    <style>
+      .slide-container {
+        width: 1280px;
+        min-height: 720px;
+        background: #F2F2F2;
+        font-family: 'Segoe UI', Arial, sans-serif;
+        margin: 0 auto;
+        color: #333333;
+        padding: 40px;
+        display: flex;
+        flex-direction: column;
+      }
+      .title {
+        font-size: 36px;
+        font-weight: bold;
+        margin-bottom: 30px;
+        color: #f05033;
+      }
+      .content-container {
+        display: flex;
+        flex-direction: row;
+        justify-content: space-between;
+        flex: 1;
+      }
+      .text-content {
+        flex: 1;
+        padding-right: 30px;
+      }
+      .image-content {
+        flex: 1;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+      }
+      .definition {
+        font-size: 24px;
+        margin-bottom: 20px;
+      }
+      .feature-list {
+        font-size: 20px;
+        margin-bottom: 20px;
+      }
+      .feature-item {
+        margin-bottom: 10px;
+        display: flex;
+        align-items: center;
+      }
+      .feature-icon {
+        color: #f05033;
+        margin-right: 10px;
+      }
+      .workflow-image {
+        max-width: 550px;
+        max-height: 400px;
+        border: 1px solid #e0e0e0;
+        border-radius: 8px;
+        box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+      }
+    </style>
+  </head>
+  <body>
+    <div class="slide-container">
+      <h1 class="title">Git: O Coração do Controle de Versão Distribuído</h1>
+      
+      <div class="content-container">
+        <div class="text-content">
+          <p class="definition">
+            <strong>Git é um Sistema de Controle de Versão Distribuído (DVCS)</strong> que permite rastrear mudanças no código-fonte durante o desenvolvimento de software.
+          </p>
+          
+          <div class="feature-list">
+            <div class="feature-item">
+              <i class="fas fa-check-circle feature-icon"></i>
+              <span><strong>Distribuído:</strong> Cada desenvolvedor tem uma cópia completa do repositório.</span>
+            </div>
+            <div class="feature-item">
+              <i class="fas fa-bolt feature-icon"></i>
+              <span><strong>Velocidade:</strong> Operações locais rápidas, sem dependência de servidor.</span>
+            </div>
+            <div class="feature-item">
+              <i class="fas fa-shield-alt feature-icon"></i>
+              <span><strong>Integridade:</strong> Verificação criptográfica de dados (SHA-1).</span>
+            </div>
+            <div class="feature-item">
+              <i class="fas fa-code-branch feature-icon"></i>
+              <span><strong>Branching:</strong> Criação de branches leves para experimentação.</span>
+            </div>
+            <div class="feature-item">
+              <i class="fas fa-history feature-icon"></i>
+              <span><strong>Histórico:</strong> Registro completo de todas as alterações.</span>
+            </div>
+          </div>
+          
+          <p class="definition">
+            <strong>Criado por Linus Torvalds em 2005</strong> para o desenvolvimento do kernel Linux.
+          </p>
+
+          <div class="bg-red-50 p-3 rounded-lg border-l-4 border-red-500">
+            <h3 class="font-bold mb-1">Diferencial do Git:</h3>
+            <p>Ao contrário de outros sistemas de controle de versão, o Git armazena <span class="highlight">snapshots</span> do projeto, não apenas as diferenças entre arquivos.</p>
+          </div>
+        </div>
+        
+        <div class="image-content">
+          <img src="img/fluxo_git.webp" alt="Fluxo de trabalho do Git" class="workflow-image">
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
